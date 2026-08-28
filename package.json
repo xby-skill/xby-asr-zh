@@ -1,0 +1,39 @@
+{
+  "name": "xby-asr-zh",
+  "version": "1.0.0",
+  "description": "中文语音识别",
+  "keywords": [
+    "xby-asr-zh",
+    "xby",
+    "asr",
+    "zh",
+    "中文",
+    "语音",
+    "识别"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "cordis.patch.yml"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xby_skill/xby-asr-zh.git"
+  },
+  "homepage": "",
+  "bugs": {
+    "url": "https://github.com/xby_skill/xby-asr-zh/issues"
+  },
+  "author": "",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
